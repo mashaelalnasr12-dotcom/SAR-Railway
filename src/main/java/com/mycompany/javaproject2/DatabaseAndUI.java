@@ -9,7 +9,7 @@ class DBConnection {
     private static final String USER = "root";
 
     // Change this if your MySQL password is different.
-    private static final String PASSWORD = "SW1234";
+    private static final String PASSWORD = "YOUR_MYSQL_PASSWORD";
 
     public static Connection getConnection() {
         try {
